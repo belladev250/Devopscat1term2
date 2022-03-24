@@ -4,10 +4,10 @@
   "description": "Electricity API APP",
   "main": "./src/index.ts",
   "scripts": {
-    "start": "nodemon ./src/index.ts",
-    "build": "tsc --build ",
+    "start": "node init && nodemon ./src/index.ts",
+    "build": "node init && tsc --build ",
     "test": "jest",
-    "dev": "nodemon ./src/index.ts",
+    "dev": "node init && nodemon ./src/index.ts",
     "prod": "tsc && node ./src/index.ts",
     "sequelize": "./node_modules/.bin/babel-node ./node_modules/.bin/sequelize $*",
     "db:create": "./node_modules/.bin/sequelize db:create",
